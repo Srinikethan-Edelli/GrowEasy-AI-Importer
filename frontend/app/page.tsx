@@ -48,7 +48,7 @@ export default function Home() {
       formData.append("file", file);
 
       const response = await fetch(
-        "http://localhost:5000/api/upload",
+        "https://groweasy-ai-importer-ar7k.onrender.com/api/upload",
         {
           method: "POST",
           body: formData,
